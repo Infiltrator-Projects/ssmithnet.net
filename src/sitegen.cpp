@@ -53,7 +53,7 @@ static string page_start(const string& title, const string& description, const s
     const string filename = active == "Home" ? "" : active == "Workbench" ? "workbench.html" : active == "Projects" ? "projects.html" : active == "Garage" ? "garage.html" : active == "Download" ? "downloads/model-11-sandy/" : "about.html";
     const string prefix = active == "Download" ? "../../" : "";
     // Use existing site imagery for social previews; never claim an invented app screenshot.
-    const string social_image = active == "Home" ? "revox-b77-mkii-dbx224-technics-su-z400.webp" :
+    const string social_image = active == "Home" ? "revox-b77-agfa-nab-front.webp" :
                                 active == "Garage" ? "e250-cdi-three-quarter.webp" : "";
     const string social_meta = social_image.empty() ? "" :
         "<meta property=\"og:image\" content=\"https://ssmithnet.net/assets/photos/" + social_image + "\">" +
@@ -175,12 +175,12 @@ static string render_home() {
     <div class="showcase-description">
       <p class="eyebrow">Featured hardware · Open-reel audio</p>
       <h2>ReVox B77 Mk II <span>+ dbx 224 + Technics SU-Z400</span></h2>
-      <p>My ReVox B77 Mk II, dbx 224 and Technics SU-Z400 represent three distinct parts of my analogue setup: tape transport, external Type II noise reduction and stereo amplification. The redrawn artwork includes the BASF tape reel and my silver metal reel. The Workbench has the equipment story.</p>
+      <p>My ReVox B77 Mk II, dbx 224 and Technics SU-Z400 represent three distinct parts of my analogue setup: tape transport, external Type II noise reduction and stereo amplification. Here the B77 is fitted with my matching 10-inch AGFA PEM 468 reels on NAB hubs. The Workbench has the equipment story.</p>
       <a class="ui-action ui-action-outline" href="workbench.html#revox-b77">Explore the tape setup <span aria-hidden="true">↗</span></a>
     </div>
     <figure class="revox-preview">
-      <img src="assets/photos/revox-b77-mkii-dbx224-technics-su-z400.webp" width="1200" height="900" decoding="async" alt="Illustration of my ReVox B77 Mk II with BASF tape reel on the left, silver metal reel on the right and illuminated VU meters; the dbx 224 and Technics SU-Z400 amplifier are below">
-      <figcaption>ReVox B77 Mk II · dbx 224 · Technics SU-Z400 · redrawn from my own equipment.</figcaption>
+      <img src="assets/photos/revox-b77-agfa-nab-front.webp" width="1200" height="900" decoding="async" alt="Front view of my ReVox B77 Mk II with two silver AGFA reels and illuminated VU meters above the dbx 224 and Technics SU-Z400">
+      <figcaption>ReVox B77 Mk II with 10-inch NAB reels · Illustration based on my photograph.</figcaption>
     </figure>
   </article>
   <aside class="home-garage-panel" aria-labelledby="home-garage-title">
@@ -494,13 +494,13 @@ static string render_workbench() {
 <section id="revox-b77" class="project-section analog-section">
   <header class="section-heading"><p class="eyebrow">Analogue · Real hardware</p><h2>ReVox B77 Mk II, dbx 224 and Technics SU-Z400.</h2><p class="section-deck">A different way of seeing an engineering system work.</p></header>
   <div class="analog-feature-body">
-    <figure><img src="assets/photos/revox-b77-mkii-dbx224-technics-su-z400.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Redrawn ReVox B77 Mk II with BASF reel and silver metal reel, above a dbx 224 and Technics SU-Z400 integrated amplifier"><figcaption>A clean redraw based on my own recorder, metal reel, dbx unit and Technics amplifier, not an original photograph.</figcaption></figure>
+    <figure><img src="assets/photos/revox-b77-agfa-nab-front.webp" width="1200" height="900" loading="lazy" decoding="async" alt="ReVox B77 Mk II with matching AGFA PEM 468 reels on black NAB hubs, tape on the left and an empty take-up reel on the right"><figcaption>Illustration based on my photograph of the ReVox, dbx 224 and Technics SU-Z400.</figcaption></figure>
     <div><p class="eyebrow">The equipment</p><h3>Open-reel recording, noise reduction and amplification.</h3>
       <p>The ReVox B77 Mk II is a two-channel open-reel tape recorder. Its moving reels, transport controls and VU meters make the recording process visible in a way that software often conceals. There are separate left and right line inputs and outputs on the back of my machine.</p>
       <p>The dbx Model 224 is an external Type II encode/decode noise-reduction unit. It is part of the recording and playback signal path, not a replacement for the recorder's mechanical transport. The recorder and noise-reduction processor have different jobs, but their settings and connections matter together.</p>
       <p>The Technics SU-Z400 is my stereo integrated amplifier, with front-panel bass, treble, balance and volume sliders. It sits beneath the dbx unit in my setup and represents the listening and amplification side of the equipment.</p>
-      <p>The redraw follows my photographs: a BASF reel and the distinctive silver metal reel on the B77, its illuminated meters, the dbx 224 below and the Technics amplifier beneath that. It is a depiction of the hardware, not a claim about the exact current cable routing.</p>
-      <dl class="analog-specs"><div><dt>Recorder</dt><dd>ReVox B77 Mk II</dd></div><div><dt>Noise reduction</dt><dd>dbx 224 · Type II</dd></div><div><dt>Amplifier</dt><dd>Technics SU-Z400</dd></div><div><dt>Reels</dt><dd>BASF and silver metal reel</dd></div><div><dt>Deck connections</dt><dd>Two-channel line input and output</dd></div></dl>
+      <p>Both 10-inch AGFA PEM 468 reels sit on black NAB hubs. You can see the brown tape through the three openings in the left reel. The take-up reel on the right is empty.</p>
+      <dl class="analog-specs"><div><dt>Recorder</dt><dd>ReVox B77 Mk II</dd></div><div><dt>Noise reduction</dt><dd>dbx 224 · Type II</dd></div><div><dt>Amplifier</dt><dd>Technics SU-Z400</dd></div><div><dt>Reels</dt><dd>Two 10-inch AGFA PEM 468 reels on NAB hubs</dd></div><div><dt>Deck connections</dt><dd>Two-channel line input and output</dd></div></dl>
     </div>
   </div>
 <a class="chapter-backlink" href="#workbench-topics">↑ Back to Workbench topics</a>
@@ -697,7 +697,7 @@ static string render_about() {
 <section id="interests" class="about-interests">
   <header class="section-heading"><p class="eyebrow">Away from the code</p><h2>Machines, music<br>and other interests.</h2><p class="section-deck">The website is wider than the software projects.</p></header>
   <div class="project-content">
-    <article class="interest-entry"><h3>Open-reel tape.</h3><p>My ReVox B77 Mk II, dbx 224 and Technics SU-Z400 bring together tape transport, analogue recording, Type II noise reduction and stereo amplification. The silver metal reel is part of the equipment I enjoy as much as the sound and the engineering behind it. Their own equipment story belongs in the <a href="workbench.html#revox-b77">Workbench</a>.</p></article>
+    <article class="interest-entry"><h3>Open-reel tape.</h3><p>My ReVox B77 Mk II, dbx 224 and Technics SU-Z400 bring together tape transport, analogue recording, Type II noise reduction and stereo amplification. The silver AGFA reels are part of the equipment I enjoy as much as the sound and the engineering behind it. Their own equipment story belongs in the <a href="workbench.html#revox-b77">Workbench</a>.</p></article>
     <article class="interest-entry"><h3>Films, games and cars.</h3><p>Music, films and games are part of the picture alongside the cars. Some ideas have also led to my own simulation projects, but enjoying those subjects came first. The <a href="garage.html">Garage</a> contains the record of the vehicles I have owned.</p></article>
   </div>
   <article class="watch-feature" id="daytona" aria-labelledby="daytona-title">
